@@ -20,7 +20,7 @@ We build software and shared infrastructure for data-intensive astronomy. This d
 
 All repositories are listed alphabetically, including forks and private projects. Descriptions come directly from each repository’s GitHub description field; **—** means no description has been set. Private repositories are included for visibility, with source access limited to authorized collaborators.
 
-The **🍎** column marks apple-named repositories with **✅**, including applecrab varieties. The linked variety names provide sources for their origins.
+The **🍎** column marks apple-named repositories with **✅**. The linked variety names provide sources for their origins.
 
 | Repository | Visibility | Description | 🍎 | Apple variety and origin |
 | --- | --- | --- | :---: | --- |

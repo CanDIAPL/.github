@@ -20,7 +20,7 @@ We build software and shared infrastructure for data-intensive astronomy. This d
 
 All repositories are listed alphabetically, including forks and private projects. Descriptions come directly from each repository’s GitHub description field; **—** means no description has been set. Private repositories are included for visibility, with source access limited to authorized collaborators.
 
-The **🍎** column marks apple-named repositories with **✅**. The linked variety names provide sources for their origins.
+The **🍎** column uses **✅** for matching apple names and **🟡** for partial matches that share a word with an apple name. The linked apple names provide sources for their origins.
 
 | Repository | Visibility | Description | 🍎 | Apple variety and origin |
 | --- | --- | --- | :---: | --- |
@@ -28,11 +28,11 @@ The **🍎** column marks apple-named repositories with **✅**. The linked vari
 | [alert_packet](https://github.com/CanDIAPL/alert_packet) | Public | LSST Alert schemas in Avro format. | — | — |
 | [AstroPhot-tool](https://github.com/CanDIAPL/AstroPhot-tool) | Public | AstroPhot wrapper for CanDIAPL data processing workflows | — | — |
 | [candiamazing](https://github.com/CanDIAPL/candiamazing) | Public | A template for designing a repository for a scientific python package | — | — |
-| `canfar-comet` | Private | CANFAR Orchestration for Managed Environment Transfers (COMET) | — | — |
+| `canfar-comet` | Private | CANFAR Orchestration for Managed Environment Transfers (COMET) | 🟡 | [Red Comet](https://adamapples.blogspot.com/2012/08/red-comet-apple.html) is an apple nickname documented at Tree-Licious Orchards in Port Murray, New Jersey, USA. |
 | [canfar-cutout-worker](https://github.com/CanDIAPL/canfar-cutout-worker) | Public | — | — | — |
 | [FASTDB](https://github.com/CanDIAPL/FASTDB) | Public | Development of the Fast Access to Survey Transients Database (FASTDB)  | — | — |
 | `Gala` | Private | Codebase to listen to real time data streams (GCNs, TNS etc.) and store them in database | ✅ | [Gala](https://www.nationalfruitcollection.org.uk/full2.php?fruit=apple&id=2183) originated with J. H. Kidd’s breeding work in Greytown, Wairarapa, New Zealand. |
-| [lass](https://github.com/CanDIAPL/lass) | Public | LSST Alert Stream Simulator | — | — |
+| [lass](https://github.com/CanDIAPL/lass) | Public | LSST Alert Stream Simulator | 🟡 | [Lass O’Gowrie](https://www.nationalfruitcollection.org.uk/full2.php?fruit=apple&id=3424) originated in Scotland. |
 | [melba](https://github.com/CanDIAPL/melba) | Public | Multi-messenger Event workfLow and joB Automation | ✅ | [Melba](https://www.nationalfruitcollection.org.uk/full2.php?fruit=apple&id=3899) was developed by W. T. Macoun at the Central Experimental Farm in Ottawa, Ontario, Canada. |
 | `MMP` | Private | Multi-Messenger Portal for discovering and launching astronomy tools, connecting data and compute, and building scientific workflows. | — | — |
 | [python-ci-case-study](https://github.com/CanDIAPL/python-ci-case-study) | Public | — | — | — |

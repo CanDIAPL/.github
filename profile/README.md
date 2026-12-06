@@ -42,6 +42,5 @@ The **🍎** column marks apple-named repositories with **✅**. The linked vari
 | `SILKEN` | Private | SILKEN — CanDIAPL astronomy workspace for sky data, code, tools, and jobs. | ✅ | [Silken](https://patents.google.com/patent/USPP10740P/en#description) was bred at the Pacific Agri-Food Research Centre in Summerland, British Columbia, Canada. |
 | `sunrise` | Private | Survey progress monitoring | ✅ | [Sunrise](https://patents.google.com/patent/USPP10740P/en#description) was developed by Agriculture and Agri-Food Canada’s apple breeding program in Summerland, British Columbia, Canada. |
 | `TRAIL` | Private | Task Routing, Automation, and Integration Layer: generic pipeline orchestration with typed task generation and deterministic automation. | ✅ | [Trail](https://publications.gc.ca/collections/collection_2013/aac-aafc/agrhist/A53-1672-1983-eng.pdf#page=11) is an applecrab variety developed at the Central Experimental Farm in Ottawa, Ontario, Canada. |
-| `trail-autofill-private-check-20261205` | Private | Synthetic private source for the staging TRAIL Auto-fill connection test. | — | — |
 
-*Repository visibility and descriptions last checked: December 5, 2026.*
+*Repository visibility and descriptions last checked: December 4, 2026.*

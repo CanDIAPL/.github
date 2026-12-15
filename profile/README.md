@@ -29,12 +29,12 @@ The **🍎** column uses **✅** for matching apple names and **🟡** for parti
 | [AstroPhot-tool](https://github.com/CanDIAPL/AstroPhot-tool) | Public | AstroPhot wrapper for CanDIAPL data processing workflows | — | — |
 | [candiamazing](https://github.com/CanDIAPL/candiamazing) | Public | A template for designing a repository for a scientific python package | — | — |
 | `canfar-comet` | Private | CANFAR Orchestration for Managed Environment Transfers (COMET) | 🟡 | [Red Comet](https://adamapples.blogspot.com/2012/08/red-comet-apple.html) is an apple nickname documented at Tree-Licious Orchards in Port Murray, New Jersey, USA. |
-| [canfar-cutout-worker](https://github.com/CanDIAPL/canfar-cutout-worker) | Public | — | — | — |
 | [FASTDB](https://github.com/CanDIAPL/FASTDB) | Public | Development of the Fast Access to Survey Transients Database (FASTDB)  | — | — |
 | `Gala` | Private | Codebase to listen to real time data streams (GCNs, TNS etc.) and store them in database | ✅ | [Gala](https://www.nationalfruitcollection.org.uk/full2.php?fruit=apple&id=2183) originated with J. H. Kidd’s breeding work in Greytown, Wairarapa, New Zealand. |
 | [lass](https://github.com/CanDIAPL/lass) | Public | LSST Alert Stream Simulator | 🟡 | [Lass O’Gowrie](https://www.nationalfruitcollection.org.uk/full2.php?fruit=apple&id=3424) originated in Scotland. |
 | [melba](https://github.com/CanDIAPL/melba) | Public | Multi-messenger Event workfLow and joB Automation | ✅ | [Melba](https://www.nationalfruitcollection.org.uk/full2.php?fruit=apple&id=3899) was developed by W. T. Macoun at the Central Experimental Farm in Ottawa, Ontario, Canada. |
 | `MMP` | Private | Multi-Messenger Portal for discovering and launching astronomy tools, connecting data and compute, and building scientific workflows. | — | — |
+| [Orchard](https://github.com/CanDIAPL/Orchard) | Public | Sky cutouts with a choice of engines, for SILKEN and CanDIAPL workflows. | — | Orchard is apple-related, not a cultivar. |
 | [python-ci-case-study](https://github.com/CanDIAPL/python-ci-case-study) | Public | — | — | — |
 | [RESSPECT](https://github.com/CanDIAPL/RESSPECT) | Public | The RESSPECT project is a result from an inter-collaboration agreement established between the Cosmostatistics Initiative (COIN) and the LSST Dark Energy Science Collaboration (DESC) with the goal of developing a recommendation system for telescope resource allocation able to optimize photometric supernova cosmology anaylsis. | — | — |
 | `rta-control-panel` | Private | COntrol panel for the CanDIAPL Real-Time Analysis Database | — | — |
@@ -43,4 +43,4 @@ The **🍎** column uses **✅** for matching apple names and **🟡** for parti
 | `sunrise` | Private | Survey progress monitoring | ✅ | [Sunrise](https://patents.google.com/patent/USPP10740P/en#description) was developed by Agriculture and Agri-Food Canada’s apple breeding program in Summerland, British Columbia, Canada. |
 | [TRAIL](https://github.com/CanDIAPL/TRAIL) | Public | Task Routing, Automation, and Integration Layer: generic pipeline orchestration with typed task generation and deterministic automation. | ✅ | [Trail](https://publications.gc.ca/collections/collection_2013/aac-aafc/agrhist/A53-1672-1983-eng.pdf#page=11) is an applecrab variety developed at the Central Experimental Farm in Ottawa, Ontario, Canada. |
 
-*Repository directory last updated: December 6, 2026.*
+*Repository directory last updated: December 14, 2026.*

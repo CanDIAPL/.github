@@ -34,7 +34,7 @@ The **🍎** column uses **✅** for matching apple names and **🟡** for parti
 | [lass](https://github.com/CanDIAPL/lass) | Public | LSST Alert Stream Simulator | 🟡 | [Lass O’Gowrie](https://www.nationalfruitcollection.org.uk/full2.php?fruit=apple&id=3424) originated in Scotland. |
 | [melba](https://github.com/CanDIAPL/melba) | Public | Multi-messenger Event workfLow and joB Automation | ✅ | [Melba](https://www.nationalfruitcollection.org.uk/full2.php?fruit=apple&id=3899) was developed by W. T. Macoun at the Central Experimental Farm in Ottawa, Ontario, Canada. |
 | `MMP` | Private | Multi-Messenger Portal for discovering and launching astronomy tools, connecting data and compute, and building scientific workflows. | — | — |
-| [Orchard](https://github.com/CanDIAPL/Orchard) | Public | Sky cutouts with a choice of engines, for SILKEN and CanDIAPL workflows. | — | Orchard is apple-related, not a cultivar. |
+| [Orchard](https://github.com/CanDIAPL/Orchard) | Public | Sky cutouts with a choice of engines, for SILKEN and CanDIAPL workflows. | 🟡 | Orchard is apple-related, but not an apple variety. |
 | [python-ci-case-study](https://github.com/CanDIAPL/python-ci-case-study) | Public | — | — | — |
 | [RESSPECT](https://github.com/CanDIAPL/RESSPECT) | Public | The RESSPECT project is a result from an inter-collaboration agreement established between the Cosmostatistics Initiative (COIN) and the LSST Dark Energy Science Collaboration (DESC) with the goal of developing a recommendation system for telescope resource allocation able to optimize photometric supernova cosmology anaylsis. | — | — |
 | `rta-control-panel` | Private | COntrol panel for the CanDIAPL Real-Time Analysis Database | — | — |
